@@ -1,0 +1,50 @@
+﻿{
+  "configurations": [
+    {
+      "name": "x64-Debug",
+      "generator": "Ninja",
+      "configurationType": "Debug",
+      "inheritEnvironments": [ "msvc_x64_x64" ],
+      "buildRoot": "${projectDir}\\out\\build\\${name}",
+      "installRoot": "${projectDir}\\out\\install\\${name}",
+      "cmakeCommandArgs": "",
+      "buildCommandArgs": "",
+      "ctestCommandArgs": "",
+      "variables": [
+        {
+          "name": "LIB_EAY_RELEASE",
+          "value": "C:/Users/Georgia/ComplexGameSystems/VisualStudio/MultiplayerChatSystem/MultiplayerChatLibrary/external/openssl-3.5.9/x64-Release/lib/libcrypto.lib",
+          "type": "FILEPATH"
+        }
+      ]
+    },
+    {
+      "name": "x64-Release",
+      "generator": "Ninja",
+      "configurationType": "RelWithDebInfo",
+      "buildRoot": "${projectDir}\\out\\build\\${name}",
+      "installRoot": "${projectDir}\\out\\install\\${name}",
+      "cmakeCommandArgs": "",
+      "buildCommandArgs": "",
+      "ctestCommandArgs": "",
+      "inheritEnvironments": [ "msvc_x64_x64" ],
+      "variables": [
+        {
+          "name": "LIB_EAY_DEBUG",
+          "value": "C:/Users/Georgia/ComplexGameSystems/VisualStudio/MultiplayerChatSystem/MultiplayerChatLibrary/external/openssl-3.5.9/x64-Debug/lib/libcrypto.lib",
+          "type": "FILEPATH"
+        },
+        {
+          "name": "LIB_EAY_RELEASE",
+          "value": "C:/Users/Georgia/ComplexGameSystems/VisualStudio/MultiplayerChatSystem/MultiplayerChatLibrary/external/openssl-3.5.9/x64-Release/lib/libcrypto.lib",
+          "type": "FILEPATH"
+        },
+        {
+          "name": "SSL_EAY_RELEASE",
+          "value": "C:/Users/Georgia/ComplexGameSystems/VisualStudio/MultiplayerChatSystem/MultiplayerChatLibrary/external/openssl-3.5.9/x64-Release/lib/libssl.lib",
+          "type": "FILEPATH"
+        }
+      ]
+    }
+  ]
+}
